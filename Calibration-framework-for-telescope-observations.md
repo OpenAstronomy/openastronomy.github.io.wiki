@@ -38,7 +38,7 @@ data container, which stores the order of the calibration procedures, as well as
 guarantees the main two advantages from this project: Firstly, since all the user inputs are saved, any user can
 repeat the calibration treatment, as long as, there is access to the raw observations and the data on this container. Secondly, since all the steps are preserved, this set-up can accomplish an error propagation from the original data to the final calibrated output. Even though, the pixel noise can be easily calculated from the instrument manufacturer documentation, most published research does not include the uncertainty source due to the complexity of the calibration process. Instead, researchers commonly take a 5% error on the pixel value which is the upper limit in high quality observations of standard stars. This is accepted as a constant value even though the mathematical foundation in the error propagation is well establish [5].  Nevertheless, once all the calibration steps are properly stored a reduction pipeline such as this one, could automatically repeat the calibration steps on the error frame. This approach would address this issue while reducing the calibration complexity.
 
-#### Milestones
+### Milestones
 
 ##### Data calibration framework:
 
@@ -63,7 +63,49 @@ At this design layer, the project includes functions to bring some feedback to t
  
 The complete design includes an user interface to link input files and to launch the calibration algorithms. The sketch in Fig.3 displays the widgets on the main window: A region, which lists the treatments so far performed and provides the option to select them, relaunching, adding or deleting. In the central region, we can adjust the configuration of the treatment currently selected. The number of arguments depend on the task selected. Below there is an inbuilt terminal to display output information from the executed task. Finally, on the right there is a window with all files belonging to the current observation. In this region shortcuts may be added to display these files using tools such as [matplotlib](https://github.com/matplotlib) or [pyds9](https://github.com/ericmandel/pyds9).
 
-#### References
+### Timeline
+
+**Introduction to telescope data calibration (April 23 — April 27):**
+
+We will use the first week to familiarize the students with the instrument allocation time procedure, telescope observation and the data calibration. For the later case, I propose to follow the examples in my [video tutorials](https://www.youtube.com/watch?v=BtTr_F08y7o&list=PLza8S46F-17XLmPkVpQLJb5C3qUQAEUq7).
+
+**Abril 30 — May 4 (1 week):**
+
+The second week is employed to lay out the workflow for the first milestone: The calibration framework. The tasks to consider include defining the inputs and outputs configuration for the calibration data container, defining the structure of the configuration files and the requirements for third party algorithms integration. Furthermore, there will be an introduction to telescope observational files using astropy and an introduction to pandas dataframes. Finally, we will discuss the best code design so that the community can share and install the code.
+
+**May 7 — May 11 (1 week):**
+
+The third week is employed to lay out the workflow for the second milestone: The user feedback framework. The tasks to consider are the functions, which will be provided to the developer to design a quality check-up after each algorithm and establish a label system for output files in order to easily distinguish the outputs from each algorithm. Finally, a set of functions will be declared in order to plot the output data for the calibration log and the graphs displayed at each iteration if required. Furthermore there will be an introduction to matplotlib display and widgets and python terminal I/O.
+
+**May 14 — May 25 (2 week):**
+
+At this point we will start to write the project code focusing on the first milestone.
+
+**May 28 — June 8 (2 weeks):**
+
+At this point we will start to write the project code focusing on the second milestone. 
+
+**June 11 — June 15 (1 week):**
+
+The core functions of the project are expected to be ready at this deadline. This week will be employed to run a basic data reduction from the point of view of an astronomer seeking to write their own reduction pipeline using this project functions. Additionally, we will start to write the documentation.
+
+**June 18 — June 22 (1 week):**
+
+A week will be spent discussing the basic GUI to employ over the project functions. The design will encourage the installation of new image procesing algorithms and instruments configuration. Furthermore, there will be tutorials on PyQt and QTdesigner. 
+
+**June 25 — July 6 (2 weeks):**
+
+At this point, we will start to write the project code for the GUI.
+
+**July 9 — July 13 (1 weeks):**
+
+Once the complete project code is ready, along with its GUI, we will run tests during one week seeking bugs and the input from colleagues from both the python and astronomical communities. Additional work will be performed on the documentation to include the GUI description.
+
+**July 16 (suggested pencils down date) — July 20 (final evaluation deadline):**
+
+Finish the documentation and write some tutorials. Look for any code issues which may exist. Confirm the installation on different operative systems.
+
+### References
 
 [1] Doug Tody. The IRAF data reduction and analysis system. page 733–748, 1986.
 
