@@ -13,7 +13,7 @@ their corresponding calibration files. The data reduction, however, must be acco
 past 30 years, IRAF [1] has been the main tool available to the community for this purpose. Furthermore, thanks
 to its documentation and argument-based functions, it provides enough flexibility to treat data from any
 instrument. Despite these unmatched features, this library application remains very challenging for both novice
-and experienced users. In “The Zen of IRAF” guide by A Charles Pullen we can read in the introduction: “The [IRAF] user
+and experienced users. In “The Zen of IRAF” guide by A. Charles Pullen we can read in the introduction: “The [IRAF] user
 who doesn’t [see every error message, as a worthy challenge] will likely be found naked, screaming, in the rain, on
 a dark night, in their local city park prior to being institutionalized”. Given the current situation, those seeking to
 use the available astronomical data have two options: Develop their own solutions via image processing algorithms
