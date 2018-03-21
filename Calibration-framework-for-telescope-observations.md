@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This project proposes a reduction pipeline for astronomical data capable to store the calibration steps configuration. This scheme would make possible an error propagation along the calibration process. Finally, this reduction pipeline would encourage sharing methodologies among users. 
+This project proposes a set of tools to integrate image processing algorithms into a pipeline for the calibration of astronomical data. The project functions operate as a layer between the user input/output parameters and the mathematical operations. The latter may be developed by the user or imported from python astronomical packages such as astropy. Since the library stores all the user steps, it can repeat the whole calibration procedure automatically. This functionality will facility the teaching and publishing of the astronomical data calibrations. Furthermore, it will also improve the error propagation into the final scientific data.
 
 ### Description
 
@@ -32,11 +32,10 @@ found within the [Astropy](http://www.astropy.org/) project. The “ccdproc” p
  "Project workflow")
 
 This project seeks to relay on these works, while also introducing a new layer of features to improve
-the astronomical data calibration by making it easier to share and also by improving its scientific value. The diagram
-on Fig.1 displays a basic workflow structure for this calibration framework. At the heart of this design we find a
-data container, which stores the order of the calibration procedures, as well as, their configuration. This container
-guarantees the main two advantages from this project: Firstly, since all the user inputs are saved, any user can
-repeat the calibration treatment, as long as, there is access to the raw observations and the data on this container. Secondly, since all the steps are preserved, this set-up can accomplish an error propagation from the original data to the final calibrated output. Even though, the pixel noise can be easily calculated from the instrument manufacturer documentation, most published research does not include the uncertainty source due to the complexity of the calibration process. Instead, researchers commonly take a 5% error on the pixel value which is the upper limit in high quality observations of standard stars. This is accepted as a constant value even though the mathematical foundation in the error propagation is well establish [5].  Nevertheless, once all the calibration steps are properly stored a reduction pipeline such as this one, could automatically repeat the calibration steps on the error frame. This approach would address this issue while reducing the calibration complexity.
+the astronomical data calibration by making it easier to share and also by improving its scientific value. The diagram on Fig.1 displays a basic workflow structure for this calibration framework. At the heart of this design we find a data container, which stores the order of the calibration procedures, as well as, their configuration. This container guarantees the first benefit from this project: Since all the user inputs are saved, any user can
+repeat the calibration treatment, as long as, they have access to the raw observations and the data on this container. The secondary advantage from this design lies in the potential for error propagation from the original data to the final calibrated output. Even though, the pixel noise can be easily calculated from the instrument manufacturer documentation, most published research does not include the uncertainty source due to the complexity of the calibration process. Instead, researchers commonly take a 5% error on the pixel value which is the upper limit in high quality observations of standard stars. This is accepted as a constant value even though the mathematical foundation in the error propagation is well establish [5]. As an improvement from this situation, the library functions would provide a basic error propagation scheme: For each input file the code would generate a pixel noise image from the data on the fits file header. Afterwards, at each calibration step the library functions would repeat the operation on this uncertainty frame, hence, propagating the error. Additionally, the user would also have the option to declare an error propagation algorithm in their own functions.
+
+Finally, an essential aspect in the astronomical data reduction procedure is the capability to visualise the outputs from each calibration step. Using the tools available from the python community, this library will include functions towards this purpose. In the basic project scope, this represents a log, in which the user parameters are stored and the outputs printed. The user, however, would have the tools to define a plotting style in their algorithm so it is included in the log. In the long term aims, a basic graphical interface to run the tasks could be generated using Jupyter notebooks and widgets.
 
 ### Milestones
 
