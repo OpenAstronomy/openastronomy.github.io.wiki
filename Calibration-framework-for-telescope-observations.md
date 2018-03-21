@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This project proposes a set of tools to integrate image processing algorithms into a pipeline for the calibration of astronomical data. The project functions operate as a layer between the user input/output parameters and the mathematical operations. The latter may be developed by the user or imported from python astronomical packages such as astropy. Since the library stores all the user steps, it can repeat the whole calibration procedure automatically. This functionality will facility the teaching and publishing of the astronomical data calibrations. Furthermore, it will also improve the error propagation into the final scientific data.
+This project proposes a set of tools to integrate image processing algorithms into a pipeline for the calibration of astronomical data. The project functions operate as a layer between the user input/output parameters and the mathematical operations. The latter may be developed by the user or imported from python astronomical packages such as astropy. Since the library tools store all the user steps, it can repeat the whole calibration procedure automatically. This functionality will facility the teaching and publishing of the astronomical data calibrations. Furthermore, it will also improve the error propagation into the final scientific data.
 
 ### Description
 
