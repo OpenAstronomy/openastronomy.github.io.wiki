@@ -1,7 +1,7 @@
 # Requirements
 
-Open Astronomy requires that the students do the following before the
-application deadline (25th of March 2016):
+Open Astronomy requires that the contributor do the following before the
+application deadline (approx end of March - [check the timeline for exact dates](https://developers.google.com/open-source/gsoc/timeline)):
 
 1. Introduce yourself in the mailing list (or IRC channel) of the organisation
    you want to work with.
@@ -12,36 +12,41 @@ application deadline (25th of March 2016):
    will show that you have been able to set up the developer environment. Check for issues marked "easy" or "package-novice" in each organization. Don't be afraid to contact the development mailing list if you have questions or run into trouble setting up a development environment.
 
 # Application
-## Student Information
+## Contributor Information
 * **Name:** 
 * **Email:** 
 * **Time-zone:**
-* **IRC Handle:**
+* **Matrix/slack/IRC Handle:**
 * **Github/BitBucket username:**
 * **Blog:** 
 * **Blog RSS feed:**
 * **PR link(s):**
 
-## University Information
-* **University:**
-* **Major:**
-* **Current year:**
-* **Graduation Date:**
-* **Degree:**
+### Background
+*Tell us a bit about yourself*
 
-## Project Proposal Information
+### Interest in Open Astronomy
+*Why do you want to work with us?*
+
+
+## Project Proposal Application
 **Proposal Title:**
 
-### **Abstract:**
+### **Summary:**
+*Explain why this project is attractive to you and why you think you can do it.*
 
-## Deliverables
+
+### Deliverables
 **1.**
 
 **2.**
 
 **3.**
 
-## Detailed Description
+
+### Description/timeline
+*Break your project in blocks, what do you expect you will do each week?*
+
 |Period|Description|
 |------|-----------|
 |Community Bonding period| ... |
@@ -51,11 +56,20 @@ application deadline (25th of March 2016):
 
 ## GSoC
 
-### Have you participated previously in GSoC? when? with which project?
+### Have you participated previously in GSoC? When? With which project?
 
 ### Are you also applying to other projects?
 
-## Commitment
-Holidays plans, expected working hours, ...
+### Schedule availability
+*Tell us about your plans for holidays during the time of the programme.*
+
 
 ## Other comments
+
+
+
+
+
+
+
+    
