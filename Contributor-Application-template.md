@@ -32,8 +32,11 @@ application deadline (approx end of March - [check the timeline for exact dates]
 ## Project Proposal Application
 **Proposal Title:**
 
+**Organisation:**
+
 ### **Summary:**
 *Explain why this project is attractive to you and why you think you can do it.*
+
 
 
 ### Deliverables
