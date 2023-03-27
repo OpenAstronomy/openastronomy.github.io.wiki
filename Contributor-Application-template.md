@@ -13,29 +13,38 @@ application deadline (approx end of March - [check the timeline for exact dates]
 
 # Application
 ## Contributor Information
-* **Name:** 
-* **Email:** 
-* **Time-zone:**
+* **Name:** DEBANJAN MUKHERJEE
+* **Email:** debanjanrick04@gmail.com
+* **Time-zone:**IST KOLKATA(GMT+5:30)
 * **Matrix/slack/IRC Handle:**
-* **Github/BitBucket username:**
+* **Github/BitBucket username:**RickDeb2004
 * **Blog:** 
 * **Blog RSS feed:**
 * **PR link(s):**
 
 ### Background
-*Tell us a bit about yourself*
 
+Hello, I am Debanjan Mukherjee, currently enrolled in 4 year B.TECH degree in INDUSTRIAL DESIGN ,at NIT ROURKELA. Highly experienced in AI , C++, Backend development. Interested in distributed systems, backend engineering & cyber-security. Open Source Enthusiast. Love to deep dive into cool technologies and always learning something new. 
+**skills: c , c++ ,python, js, html, css, nodejs, RESTAPI, REACT, MONGODB, EXPRESS jS....**
+* **Experience:**
+1. _**Qualified in final round of HackNITR 4.0 among 23 teams around the globe. I participated as backend developer and blockchain developer and was the team leader of my team.**_
+2. _**currently participated in GFG hackathon and ISM DHANBAD hackathon**_
 ### Interest in Open Astronomy
-*Why do you want to work with us?*
 
+As I am cosmo lover, first of all the name attracted me  and I am highly curious about  the project "Optimizing Radis app".The most encouraging part is the skill requirement of the project matches my current skill. I strongly believe that I can make this project more accessible for users.As I am in my first year only, I will learn so many things from this project.
 
 ## Project Proposal Application
-**Proposal Title:**
+**Proposal Title:****OpenAstro**
 
-**Organisation:**
+**Organisation:**OpenAstronomy
 
 ### **Summary:**
 *Explain why this project is attractive to you and why you think you can do it.*
+As all the requirements of the project matches my current skills...so I am highly curious to work on it ..
+**MY IDEAS REGARDING**
+ 1. _**CHANGING ITS UI FOR BETTER LOOK**_
+2._**USING FASTAPI for fast responses but I usually use RESTAPI.**_
+
 
 
 
@@ -60,9 +69,9 @@ application deadline (approx end of March - [check the timeline for exact dates]
 ## GSoC
 
 ### Have you participated previously in GSoC? When? With which project?
-
+_**NO**_
 ### Are you also applying to other projects?
-
+_**YES**_
 ### Schedule availability
 *Tell us about your plans for holidays during the time of the programme.*
 
