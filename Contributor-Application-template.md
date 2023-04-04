@@ -1,4 +1,4 @@
-# Requirements
+* # Requirements
 
 Open Astronomy requires that the contributor do the following before the
 application deadline (approx end of March - [check the timeline for exact dates](https://developers.google.com/open-source/gsoc/timeline)):
@@ -42,12 +42,12 @@ As I am cosmo lover, first of all the name attracted me  and I am highly curious
 *Explain why this project is attractive to you and why you think you can do it.*
 As all the requirements of the project matches my current skills...so I am highly curious to work on it ..
 **MY IDEAS REGARDING**
- 1. _**CHANGING ITS UI FOR BETTER LOOK**_
-2._**USING FASTAPI for fast responses but I usually use RESTAPI.**_
-3._**using better libraries for plotting graphs.**_
-4._**The interface of the web app is not good ,so need to work on the inter face .**_
-5._**I will  make an searchAPI for data searching and making an API for training  the data model set**_
-6._**For better user accessibility I can use google auth and I have made an OTP generator API ,that I can implement on this project**_ 
+ * 1. _**CHANGING ITS UI FOR BETTER LOOK**_
+* 2._**USING FASTAPI for fast responses but I usually use RESTAPI.**_
+* 3._**using better libraries for plotting graphs.**_
+* 4._**The interface of the web app is not good ,so need to work on the inter face .**_
+* 5._**I will  make an searchAPI for data searching and making an API for training  the data model set**_
+* 6._**For better user accessibility I can use google auth and I have made an OTP generator API ,that I can implement on this project**_ 
 
 
 
