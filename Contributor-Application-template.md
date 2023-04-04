@@ -49,9 +49,15 @@ As all the requirements of the project matches my current skills...so I am highl
 
 
 ### Deliverables
-**1.**
+**1.****After looking your web app ,I think we should implement some major changes like use of RESTAPI, by this the whole web app model have better client server reach and we should implement a signup and better authentication page for better user availability .**
+ **I have resolved this issue earlier in my hackathon project .**
+HERE THE PROJECT LINK : https://github.com/RickDeb2004/SPAMBYTES-HACKFEST/tree/master (this is an OTP generator API).
+will help in authentication.
 
-**2.**
+
+**2.**   **Now second thing I have observed that I can make a better SEARCH API.**
+**SEARCH API project link:https://github.com/RickDeb2004/MONDAY-MORNING-_TASK-BACKEND**
+**HERE I MADE A PRODUCT BASED SEARCH API AND I CAN MAKE THE SAME FOR OUR ORGANIZATION.**
 
 **3.**
 
@@ -78,7 +84,7 @@ _**YES**_
 
 ## Other comments
 
-
+**CONCLUSION** : **_I agree that I am currently only first year under-graduate student but I have passion to be a good  developer for the community and have passion to contribute in the organization for the good of community. If you give me chance , I can  do better and will learn as  always love to deep dive into cool technologies and cool learnings._**
 
 
 
