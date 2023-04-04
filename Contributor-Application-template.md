@@ -15,12 +15,12 @@ application deadline (approx end of March - [check the timeline for exact dates]
 ## Contributor Information
 * **Name:** DEBANJAN MUKHERJEE
 * **Email:** debanjanrick04@gmail.com
-* **Time-zone:**IST KOLKATA(GMT+5:30)
-* **Matrix/slack/IRC Handle:**
-* **Github/BitBucket username:**RickDeb2004
+* Time-zone: KOLKATA(GMT+5:30)
+* Matrix/slack/IRC Handle: https://app.slack.com/client/T9E5R3R9S/C9F7X0ZAT
+* Github username: RickDeb2004
 * **Blog:** 
 * **Blog RSS feed:**
-* **PR link(s):**
+* **PR link(s):**https://github.com/RickDeb2004/radis-app
 
 ### Background
 
@@ -44,6 +44,10 @@ As all the requirements of the project matches my current skills...so I am highl
 **MY IDEAS REGARDING**
  1. _**CHANGING ITS UI FOR BETTER LOOK**_
 2._**USING FASTAPI for fast responses but I usually use RESTAPI.**_
+3._**using better libraries for plotting graphs.**_
+4._**The interface of the web app is not good ,so need to work on the inter face .**_
+5._**I will  make an searchAPI for data searching and making an API for training  the data model set**_
+6._**For better user accessibility I can use google auth and I have made an OTP generator API ,that I can implement on this project**_ 
 
 
 
@@ -80,12 +84,13 @@ will help in authentication.
 ### Have you participated previously in GSoC? When? With which project?
 _**NO**_
 ### Are you also applying to other projects?
-_**YES**_
+_**NO**_
 ### Schedule availability
-*Tell us about your plans for holidays during the time of the programme.*
 
 
-## Other comments
+July 10-july 20: I have my endsem .
+Other wise, During the working period there will be summer vaccation.
+
 
 **CONCLUSION** : **_I agree that I am currently only first year under-graduate student but I have passion to be a good  developer for the community and have passion to contribute in the organization for the good of community. If you give me chance , I can  do better and will learn as  always love to deep dive into cool technologies and cool learnings._**
 
