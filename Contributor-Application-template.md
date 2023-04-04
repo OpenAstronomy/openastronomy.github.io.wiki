@@ -68,9 +68,12 @@ will help in authentication.
 |Period|Description|
 |------|-----------|
 |Community Bonding period| ... |
-| week 1 (dates) | ...|
-| ... | ...|
-| week n | ... |
+| May 4 - 28 | Community Bonding Period: To familiarize myself completely with RADIS app and yarn functionality and architecture,get to know mentors, read documentation, get up to speed to begin working on my projects|
+| May 29|  I am starting on my suggested proposal such that in this first week I will work on making an API that helps user to sign in for better user accessibility ,I will make the API using RESTAPI and Express js |
+|May 29-July 9|1.After Making this API, will work for SEARCH API .I will make this from the data base .For testing out ,I will create a small similar type database on google firebase firestore by python (I can later convert it in java script by AI ),then I will connect it by Express middleware|
+|  July 10 - 18:00 UTC | MID TERM EVALUATION |
+| July 14 - August 21|Further this week will work on more functionality like will try to make more accurate scatter plot,need to work on the interface of the web app|
+| August 21 - 28|In this final week ,I will submit my final work product to my respected mentor|
 
 ## GSoC
 
