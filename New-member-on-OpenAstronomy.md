@@ -1,4 +1,4 @@
-# Becoming a member of Open Astronomy
+# Becoming a member of OpenAstronomy
 
 Open Astronomy is an umbrella organisation of open source projects with the common theme of astronomy for research and/or outreach.
 If you are in a similar organisation, please contact us through the mailing list and introduce yourself.
