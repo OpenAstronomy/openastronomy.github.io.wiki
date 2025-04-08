@@ -31,7 +31,7 @@ This project focuses on developing an interactive visualization tool to analyze 
 Study the data and products from multiple X-ray observatories (e.g., RXTE, NICER, NuSTAR).
 Understand the types of observations and data products relevant to black hole binaries.
 
-2.Database and Visualization Tool (First Evaluation Deliverable):
+2. Database and Visualization Tool (First Evaluation Deliverable):
 Build a database containing cleaned and pre-processed data files.
 Generate secondary data products (e.g., spectra, energy bands, light curves).
 Develop a graphical interface that interacts with the database to allow visualization over time.
