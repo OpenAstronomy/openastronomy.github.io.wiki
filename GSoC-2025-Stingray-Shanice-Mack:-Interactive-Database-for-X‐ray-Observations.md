@@ -24,12 +24,21 @@ I'm interested in Open Astronomy because of my interest in studying and research
 ### Organization: OpenAstronomy
 
 ## Summary: 
-I'm particularly interested in this project because I have experience with studying Black Holes. I understand that black hole research is extremely complicated and scientists all over the world are trying to find ways to gather more information of these complex objects. I believe with my experience in researching black holes, knowledge in astrophysics, and experience with coding makes me a great candidate for this project. 
+This project focuses on developing an interactive visualization tool to analyze and track the evolution of accreting black hole binaries using data from X-ray telescopes such as RXTE, NICER, NuSTAR, XMM-Newton, Chandra, HXMT, and INTEGRAL. These systems exhibit complex behaviors during outbursts, but current methods of study typically examine only isolated observations and single data products at a time. This fragmented approach limits our ability to form a comprehensive understanding of black hole evolution. Due to the large volume and complexity of X-ray telescope data, it's challenging to visualize the evolution of black hole systems. The current practice of analyzing one observation and one product at a time prevents researchers from efficiently identifying patterns and interactions across different observational parameters. To address this issue, we are creating a tool that aggregates & visualizes key data products, such as energy spectra and light curves, across time and instruments. This provides a unified view of black hole evolution. 
 
-## Deliverables 
-1. First, we must familiarize ourselves with different types of Xray telescopes and products we will produce. More specifically, we will be looking at telescopes such as RXTE, NICER, NuSTAR, XMM-Newton, Chandra, HXMT, and INTEGRAL. 
-2. After we familiarize ourselves with observations and products, we will start creating the database and graphic interface that will interact with the database. Our database will consist of clean files first, then creating secondary products: energy, spectra, and light curves. This deliverable is expected to be completed by the first evaluation.
-3. Lastly, we must classify the observations based on their products. We plan to use machine learning techniques to complete this step. This deliverable is expected to be met by the final evaluation.
+## Planned Deliverables 
+1. Familiarization Phase (Initial Phase):
+Study the data and products from multiple X-ray observatories (e.g., RXTE, NICER, NuSTAR).
+Understand the types of observations and data products relevant to black hole binaries.
+
+2.Database and Visualization Tool (First Evaluation Deliverable):
+Build a database containing cleaned and pre-processed data files.
+Generate secondary data products (e.g., spectra, energy bands, light curves).
+Develop a graphical interface that interacts with the database to allow visualization over time.
+
+3. Classification and Advanced Analysis (Final Evaluation Deliverable):
+Use machine learning techniques to classify observations based on their properties.
+Lay the foundation for more advanced modeling and multi-wavelength data integration in the tool.
 
 ## Description/Timeline
 Community Bonding period (May 8 - June 1): This time (about 3 weeks) should be used to complete the first milestone. We will ensure our programming environment is downloaded, up to date and we have everything we need to work on this project. We will also begin with getting familiar with the different Xray telescopes we will potentially use data from. 
